@@ -1,7 +1,6 @@
 \documentclass[conference]{IEEEtran}
 \usepackage{cite}
 \usepackage{amsmath,amssymb,amsfonts}
-\usepackage{algorithmic}
 \usepackage{graphicx}
 \usepackage{textcomp}
 \usepackage{xcolor}
@@ -22,7 +21,7 @@ for Urban Traffic Field Reconstruction}
 \author{
 \IEEEauthorblockN{Fanjun Ding and Xiaohui Huang}
 \IEEEauthorblockA{East China Jiaotong University, Nanchang, China\\
-Email: \{dingfanjun\_ml\_23@outlook.com, huangxiaohui\@ecjtu.edu.cn}
+Email: \texttt{dingfanjun\_ml\_23@outlook.com} \and \texttt{huangxiaohui@ecjtu.edu.cn}}
 }
 
 \maketitle
@@ -38,7 +37,7 @@ digital twin, crowdsourced ETA, volunteered geographic information, graph comple
 % ========== 插入 Figure 1 ==========
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\columnwidth]{fig1_reconstruction_accuracy.pdf}
+\includegraphics[width=\columnwidth]{fig1_reconstruction_accuracy.png}
 \caption{Reconstruction accuracy vs. number of observed OD pairs. The proposed method (red) consistently outperforms free-flow baseline (gray) and class-prior-only (blue), with largest gains in the sparse regime ($m \leq 100$). Error bars show $\pm 1$ standard deviation over 5 random OD samplings.}
 \label{fig:reconstruction}
 \end{figure}
