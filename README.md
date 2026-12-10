@@ -8,14 +8,14 @@
 
 - 将商业地图路径级 ETA 形式化为对路段行程时间场的稀疏线性观测 `y = Hτ + ε`
 - 三个物理先验：OpenStreetMap 自由流下界、图拉普拉斯平滑、从 ETA 自学习的道路等级延误修正
-- 在南昌昌北大学城 SUMO 数字孪生（610 有向边、129.2 km、66 信号灯）上，200 个 OD 观测达到 28.2% 边级 MAPE，20% 误差内覆盖 49.2% 路边（自由流零填充仅 42.8%）；400 观测时提升至 25.8%
+- 在南昌昌北大学城 SUMO 数字孪生（610 有向边、129.2 km、66 信号灯）上，200 个 OD 观测将边级 MAPE 从 25.4%（自由流基线）降至 20.3%，20% 相对误差内恢复的边比例（ERR20）达 63%；观测越稀疏，增益越明显
 
 ## 团队
 
 | 角色 | 姓名 |
 |---|---|
 | 指导教师 | 黄晓辉（Xiaohui Huang） |
-| 队员 | 丁凡钧（Fanjun Ding）、姜畅、邹云豪、洪瑞铧 |
+| 队员 | 丁凡钧（Fanjun Ding）、姜畅（Jiang Chang）、黄雨佳（Huang Yujia）、邹云豪（Zou Yunhao）、洪瑞铧（Hong Ruihua） |
 
 单位：华东交通大学（East China Jiaotong University），南昌
 
@@ -32,8 +32,11 @@
 
 ```
 igarss2027/                  IGARSS 2027 论文材料
+  abstract.tex                 摘要 LaTeX 源码（IEEEtran，单页摘要，含 Figure 1）
   abstract_only.pdf            EDAS 提交的摘要版（2 页）
-  full_paper.pdf               全文草稿（3 页；二、三作者名额见团队名单：姜畅、邹云豪、洪瑞铧）
+  full_paper.pdf               全文草稿（3 页；二、三作者名额见团队名单：姜畅、黄雨佳、邹云豪、洪瑞铧）
+  IGARSS2027.pdf               单页摘要 PDF（EDAS 提交版排版）
+  source.docx                  论文 Word 源文件
   IGARSS2027.sty               会议 LaTeX 样式
   call_for_papers.pdf          征文要求（官方 CFP 存档）
   code/
