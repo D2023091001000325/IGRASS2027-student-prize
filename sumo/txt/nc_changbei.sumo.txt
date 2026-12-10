@@ -1,0 +1,13 @@
+<configuration>
+    <input>
+        <net-file value="../data/net/nc_changbei.net.xml"/>
+        <route-files value="../data/rou/nc_changbei.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="10000"/>
+    </time>
+    <output>
+        <tripinfo-output value="somepath"/>
+    </output>
+</configuration>

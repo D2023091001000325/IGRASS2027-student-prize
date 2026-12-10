@@ -1,0 +1,116 @@
+{
+  "sumo": "Eclipse SUMO sumo 1.28.0",
+  "net": "E:\\Sumo\\data\\net\\nc_drivable.net.xml",
+  "seed": 20261031,
+  "durations": [
+    1800,
+    3600,
+    7200
+  ],
+  "periods": [
+    4.0,
+    2.0,
+    1.0,
+    0.5
+  ],
+  "teleport": "disabled",
+  "edge_data_period_s": 300,
+  "runs": [
+    {
+      "tag": "dur1800_p40",
+      "dur": 1800,
+      "period": 4.0,
+      "wall_s": 11.2,
+      "completed": 450,
+      "returncode": 0
+    },
+    {
+      "tag": "dur1800_p20",
+      "dur": 1800,
+      "period": 2.0,
+      "wall_s": 7.6,
+      "completed": 888,
+      "returncode": 0
+    },
+    {
+      "tag": "dur1800_p10",
+      "dur": 1800,
+      "period": 1.0,
+      "wall_s": 22.8,
+      "completed": 1365,
+      "returncode": 0
+    },
+    {
+      "tag": "dur1800_p05",
+      "dur": 1800,
+      "period": 0.5,
+      "wall_s": 79.4,
+      "completed": 1073,
+      "returncode": 0
+    },
+    {
+      "tag": "dur3600_p40",
+      "dur": 3600,
+      "period": 4.0,
+      "wall_s": 15.0,
+      "completed": 900,
+      "returncode": 0
+    },
+    {
+      "tag": "dur3600_p20",
+      "dur": 3600,
+      "period": 2.0,
+      "wall_s": 25.9,
+      "completed": 1755,
+      "returncode": 0
+    },
+    {
+      "tag": "dur3600_p10",
+      "dur": 3600,
+      "period": 1.0,
+      "wall_s": 85.0,
+      "completed": 1917,
+      "returncode": 0
+    },
+    {
+      "tag": "dur3600_p05",
+      "dur": 3600,
+      "period": 0.5,
+      "wall_s": 214.7,
+      "completed": 1342,
+      "returncode": 0
+    },
+    {
+      "tag": "dur7200_p40",
+      "dur": 7200,
+      "period": 4.0,
+      "wall_s": 45.4,
+      "completed": 1800,
+      "returncode": 0
+    },
+    {
+      "tag": "dur7200_p20",
+      "dur": 7200,
+      "period": 2.0,
+      "wall_s": 25.7,
+      "completed": 3600,
+      "returncode": 0
+    },
+    {
+      "tag": "dur7200_p10",
+      "dur": 7200,
+      "period": 1.0,
+      "wall_s": 268.2,
+      "completed": 2824,
+      "returncode": 0
+    },
+    {
+      "tag": "dur7200_p05",
+      "dur": 7200,
+      "period": 0.5,
+      "wall_s": 754.3,
+      "completed": 1437,
+      "returncode": 0
+    }
+  ]
+}

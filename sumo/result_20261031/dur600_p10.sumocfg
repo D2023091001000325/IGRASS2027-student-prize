@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="E:/Sumo/data/net/nc_changbei.net.xml"/>
+        <route-files value="E:/Sumo/data/rou/nc_dur600_p10.rou.xml"/>
+        <additional-files value="E:/Sumo/result_2026/dur600_p10.add.xml"/>
+    </input>
+    <time><begin value="0"/><end value="1500"/></time>
+    <output>
+        <tripinfo-output value="tripinfo_dur600_p10.xml"/>
+        <summary-output value="summary_dur600_p10.xml"/>
+    </output>
+    <processing>
+        <time-to-teleport value="-1"/>
+        <ignore-route-errors value="true"/>
+    </processing>
+    <report><no-step-log value="true"/><duration-log.disable value="true"/></report>
+</configuration>
